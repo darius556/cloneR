@@ -112,11 +112,11 @@ python -m unittest discover tests
 
 ## Team
 
-_Add team members, roles and links here._
+dariusculcea@gmail.com
 
 ## Contact
 
-For a live demo, partnership or press enquiries, please contact _[your name]_ at _[your email]_.
+dariusculcea@gmail.com
 
 ## License
 
